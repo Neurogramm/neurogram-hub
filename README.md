@@ -9,8 +9,3 @@
 | [Telegram Tools / Инструменты для Telegram](telegram-tools/) | Подготовка постов, боты, мини-приложения и аналитика |
 | [Business Automation / Автоматизация бизнеса](business-automation/) | Обработка заявок, работа с заказами, документы и отчёты |
 | [Developer Tools / Инструменты для разработчиков](developer-tools/) | Навигация по коду, поиск причин ошибок и проверка изменений |
-
-## Примеры анимации
-
-- [UI Motion Design / Анимация интерфейсов](motion-design/ui-motion-design/) · Кнопка «Сохранить» и время появления блика.
-- [Scroll Scrubbing / Управление анимацией при прокрутке](motion-sites/scroll-scrubbing/) · Три ракурса одного устройства.
